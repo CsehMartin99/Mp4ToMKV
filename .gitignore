@@ -1,0 +1,7 @@
+# Built by source/build.bat
+MP4toMKV.exe
+
+# Over GitHub's 100 MB file limit
+ffmpeg.exe
+
+__pycache__/
