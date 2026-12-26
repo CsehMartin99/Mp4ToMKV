@@ -17,27 +17,7 @@ Drop in MP4 files or whole folders, choose where the MKV files go, and convert. 
 
 ## Source code
 
-The app is written in C# (WinForms, .NET Framework 4.8) and needs no packages. You only need this part if you want to change it: `source\build.bat` builds `MP4toMKV.exe` with the C# compiler that comes with Windows. To run your own build, put `ffmpeg.exe` from the zip next to it.
-
-| File | What it does |
-| --- | --- |
-| `Converter.cs` | Finds the MP4 files and runs ffmpeg |
-| `MainForm.cs` | The window and the queue |
-| `Controls.cs` | Theme, buttons and the file list |
-| `FolderPicker.cs` | The Windows folder dialog |
-
-## Python script
-
-The same conversion without a window. `mp4_to_mkv.py` needs Python 3.8 or newer and ffmpeg in PATH. Its help and messages are in Hungarian.
-
-```
-python mp4_to_mkv.py                       # every MP4 in the current folder
-python mp4_to_mkv.py film.mp4              # one file
-python mp4_to_mkv.py D:/Videos -r          # a folder with its subfolders
-python mp4_to_mkv.py D:/Videos -o D:/mkv   # save somewhere else
-```
-
-Add `-f` to replace MKV files that already exist.
+The C# source is in the `source` folder inside the zip. You only need it if you want to change the app: `build.bat` there builds `MP4toMKV.exe` with the C# compiler that comes with Windows.
 
 ## FFmpeg
 
